@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLIPQUARRY — a gravity-flipped quarry</title>
+<meta name="description" content="FLIPQUARRY: dig a floating block island for six prisms, then turn gravity over and fall up to the island above.">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0a16; }
+  body { display: grid; place-items: center; }
+  #game {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    object-fit: contain; display: block; touch-action: none;
+    background: #171332; cursor: crosshair;
+  }
+  noscript {
+    position: fixed; inset: 0; display: grid; place-items: center;
+    color: #f7f0ff; font: 600 16px/1.5 system-ui, sans-serif; text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="FLIPQUARRY: dig through two floating block islands, place blocks and gather six prisms by turning gravity over"></canvas>
+<noscript>FLIPQUARRY needs JavaScript to grow its islands.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
